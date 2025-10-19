@@ -1,9 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Zap } from "lucide-react";
-
 export const Hero = () => {
-  return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+  return <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Content */}
       <div className="container mx-auto px-4 relative">
         <div className="max-w-4xl mx-auto text-center animate-fade-in">
@@ -18,7 +16,7 @@ export const Hero = () => {
           {/* Main Heading */}
           <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
             Welcome to{" "}
-            <span className="text-gradient">IEEE Student Branch</span>
+            <span className="text-gradient">VASAVI IEEE Student Branch</span>
           </h1>
 
           {/* Subheading */}
@@ -62,6 +60,5 @@ export const Hero = () => {
           <div className="w-1 h-3 bg-primary rounded-full"></div>
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
