@@ -6,15 +6,13 @@ import { Events } from "@/components/Events";
 import { Team } from "@/components/Team";
 import { Contact } from "@/components/Contact";
 import { Footer } from "@/components/Footer";
-import { ShaderAnimation } from "@/components/ui/shader-animation";
+import ShaderBackground from "@/components/ui/shader-background";
 
 const Index = () => {
   return (
     <div className="min-h-screen relative">
       {/* Global Shader Animation Background */}
-      <div className="fixed inset-0 z-0">
-        <ShaderAnimation />
-      </div>
+      <ShaderBackground />
       
       {/* Stronger Gradient Overlay */}
       <div className="fixed inset-0 z-10 bg-gradient-to-b from-background/98 via-background/96 to-background/98"></div>
