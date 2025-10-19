@@ -36,13 +36,13 @@ export function ShaderAnimation() {
 
       void main(void) {
         vec2 uv = (gl_FragCoord.xy * 2.0 - resolution.xy) / min(resolution.x, resolution.y);
-        float t = time*0.15;
-        float lineWidth = 0.003;
+        float t = time*0.05;
+        float lineWidth = 0.002;
 
         vec3 color = vec3(0.0);
         for(int j = 0; j < 3; j++){
-          for(int i=0; i < 8; i++){
-            color[j] += lineWidth*float(i*i) / abs(fract(t - 0.005*float(j)+float(i)*0.005)*3.0 - length(uv) + mod(uv.x+uv.y, 0.15));
+          for(int i=0; i < 5; i++){
+            color[j] += lineWidth*float(i*i) / abs(fract(t - 0.01*float(j)+float(i)*0.01)*5.0 - length(uv) + mod(uv.x+uv.y, 0.2));
           }
         }
         
@@ -92,7 +92,7 @@ export function ShaderAnimation() {
     // Animation loop
     const animate = () => {
       const animationId = requestAnimationFrame(animate)
-      uniforms.time.value += 0.1
+      uniforms.time.value += 0.05
       renderer.render(scene, camera)
 
       if (sceneRef.current) {
