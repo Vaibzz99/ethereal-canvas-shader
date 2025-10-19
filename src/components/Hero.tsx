@@ -1,20 +1,11 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Zap } from "lucide-react";
-import { ShaderAnimation } from "@/components/ui/shader-animation";
 
 export const Hero = () => {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
-      {/* Shader Animation Background */}
-      <div className="absolute inset-0 z-0">
-        <ShaderAnimation />
-      </div>
-      
-      {/* Gradient Overlay */}
-      <div className="absolute inset-0 z-10 bg-gradient-to-b from-background/95 via-background/80 to-background/95"></div>
-
       {/* Content */}
-      <div className="container mx-auto px-4 z-20 relative">
+      <div className="container mx-auto px-4 relative">
         <div className="max-w-4xl mx-auto text-center animate-fade-in">
           {/* Badge */}
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-muted/50 backdrop-blur-sm border border-primary/20 mb-8 animate-scale-in">
@@ -66,7 +57,7 @@ export const Hero = () => {
       </div>
 
       {/* Scroll Indicator */}
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-20 animate-bounce">
+      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
         <div className="w-6 h-10 border-2 border-primary/30 rounded-full flex items-start justify-center p-2">
           <div className="w-1 h-3 bg-primary rounded-full"></div>
         </div>
